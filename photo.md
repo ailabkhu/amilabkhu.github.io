@@ -9,6 +9,14 @@ subtitle: Life in AMI Lab
 
 ## 2026
 
+#### Gathering, September 2026    
+<img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/2609_AMI.jpg" width="700" align="center"/>
+
+
+#### ECCV2026, September 2026    
+<img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/ECCV26_01.jpg" width="700" align="center"/>
+
+
 #### CVPR2026, June 2026    
 <img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/CVPR26_03.jpg" width="700" align="center"/>
 <img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/CVPR26_02.jpg" width="700" align="center"/>
