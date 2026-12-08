@@ -59,6 +59,7 @@ Transactions on Pattern Analysis and Machine Intelligence_, _IEEE Transactions o
 * Honorable Mention Poster Award, SPIE Medical Imaging (2015)
 
 #### Talks
+* 2026.12 Toward Trustworthy Surgical AI: Explainable and Evidence-Grounded Video Understanding @ [University of Hong Kong]
 * 2026.12 Generalist Multimodal Foundation Models for Human-AI Teaming @ [IEEE BHI Special Session](https://bhi.embs.org/2026/program/generalist-and-agentic-multimodal-foundation-models-for-biomedical-data-fusion/)
 * 2026.12 Explainable Multimodal AI for Surgical Video Understanding @ [International Symposium of SAIHST](https://saihst.org/program)
 * 2026.10 Toward Trustworthy Agentic Surgical AI @ [KOSAIM2026]()
@@ -67,7 +68,7 @@ Transactions on Pattern Analysis and Machine Intelligence_, _IEEE Transactions o
 * 2025.11 Collaborative Intelligence: Enhancing Human-AI Trust through Model Interpretation @ [Korea AI Summit]()
 * 2025.10 Generative Natural Language Explanations for Trustworthy Medical AI @ [KOSAIM2025]()
 * 2025.10 Decoding Neural Models Through the Lens of Vision Language Model @ [Korea-UK Workshop on A Workshop on Intelligent Systems for Healthcare and Sustainable Energy]()
-* 2025.09 Medical Research Activities in Augmented Intelligence Lab @ [Korea-Germany Joint Workshop on Developing Globally Reliable AI Systems for Automated Surgical Procedures]()
+* 2025.09 Medical Research Activities in Augmented Intelligence Lab @ [TU Munich]()
 * 2025.08 Explaining Neural Networks Through the Lens of Vision-Language Models @ [Germany-Korea Joint Workshop]()
 * 2025.04 Explaining Neural Networks Through the Lens of Vision-Language Models @ [POSTECH CSE/GSAI Seminar]()
 * 2024.10 Interpretable Neural Networks in the Medical Domain Based on Vision-Language Models @ [KOSAIM2024]()
