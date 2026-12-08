@@ -17,27 +17,35 @@ div.row ul li {
 **Bold**: Member of Augmented Intelligence Lab.              
 
 ### 2026  
-- **[C67]** TimeTraveler: Temporal Strategy Planning with Time Dictionary for Streaming Video Understanding                                                                                                                          
+- **[C68]** TimeTraveler: Temporal Strategy Planning with Time Dictionary for Streaming Video Understanding                                                                                                                          
  **Minkuk Kim**, Junho Kim\*, **Seong Tae Kim***                                                                                                                                               
 _Conference on Neural Information Processing Systems (**NeurIPS**)_, 2026 
 
-- **[C66]** CoDeRNet: Selective Cross-Task Routing under Heterogeneous Supervision for Change Detection and Captioning                                                                                                                          
+- **[C67]** CoDeRNet: Selective Cross-Task Routing under Heterogeneous Supervision for Change Detection and Captioning                                                                                                                          
   **Eunki Cho**, **Hyeon Bae Kim**, **Seong Tae Kim***                                                                                                                                                
 _Conference on Neural Information Processing Systems (**NeurIPS**)_, 2026
 
-- **[C65]** ReQuest: Rethinking-based Question-Aware Frame Selection for Long-Form Video QA                                                                                                                                                                   
+- **[C66]** ReQuest: Rethinking-based Question-Aware Frame Selection for Long-Form Video QA                                                                                                                                                                   
 **Minkuk Kim†**, **Suyong Yun†**, **Young Tae Kim**, Jinyoung Moon, Jinwoo Choi\*, **Seong Tae Kim***                                                                                                                                               
 _European Conference on Computer Vision (**ECCV**)_, 2026 (Malmö)
 
-- **[C64]** PersonaDrive: Controllable Trajectory Prediction with Multi-Dimensional Driving Personas                                                                                                                                                        
+- **[C65]** PersonaDrive: Controllable Trajectory Prediction with Multi-Dimensional Driving Personas                                                                                                                                                        
 Chan Lee, Kimin Yun, Yuseok Bae, **Seong Tae Kim***, Jung Uk Kim\*                                                                                                                                        
 _European Conference on Computer Vision (**ECCV**)_, 2026 (Malmö)
 
-- **[J33]** SegSTRONG-C: Segmenting Surgical Tools Robustly On Non-adversarial Generated Corruptions                                                                                                                     
+- **[C64]** Teddysum at the NTCIR-19 HIDDEN-RAD2 Task: Multi-Retriever Fusion and Localized Explanation Editing                                                                                                                                                        
+**Youngseob Won**, Younggyun Hahm , Chanhyuk Yoon, **Seong Tae Kim***                                                                                                                                        
+_NTCIR Conference on Evaluation of Information Access Technologies_, 2026 (Tokyo)
+
+- **[J35]** NAR-SeqDec: Negation-Aware Sequential Concept Decomposition for Interpreting Medical Vision\u2013Language Representations in Chest Radiography                                                                                                                    
+**Youngseob Won**, **Hyeon Bae Kim**, **Jeongin Base**, **Seong Tae Kim***                                                                                                                                                                                                  
+_IEEE Access_, 2026
+
+- **[J34]** SegSTRONG-C: Segmenting Surgical Tools Robustly On Non-adversarial Generated Corruptions                                                                                                                     
 Hao Ding, Yuqian Zhang, ..., **Samra Irshad**, Shadi Albarqouni, **Seong Tae Kim**, ..., João L. Vilaça, Mathias Unberath                                                                                                                                       
 _IEEE Transactions on Medical Imaging_, 2026
 
-- **[J32]** Interpretability of Multimodal Neural Networks for Prediction of Visual Acuity in Patients with Branch Retinal Vein Occlusion                                                                                                                     
+- **[J33]** Interpretability of Multimodal Neural Networks for Prediction of Visual Acuity in Patients with Branch Retinal Vein Occlusion                                                                                                                     
 **Soyoun Won†**, Kiyoung Kim†, **Youngseob Won**, **Samra Irshad**, Sungyoung Lee, Seung-Young Yu\*, **Seong Tae Kim***                                                                                                                                       
 _Scientific Reports_, 2026
 
@@ -54,15 +62,15 @@ _MICCAI Workshop on Human-AI Collaboration_, 2026 (Strasbourg)
 **Huy Quang Le**, Loc X. Nguyen, Yu Qiao, **Seong Tae Kim***, Eui-Nam Huh\*, Choong Seon Hong\*                        
 _Conference on Computer Vision and Pattern Recognition (**CVPR**)_, 2026 (Denver)
 
-- **[J31]** Fourier-enhanced Transformer Encoder Network for Efficient Haptic Texture Modeling/Rendering                                                                                                                                               
+- **[J32]** Fourier-enhanced Transformer Encoder Network for Efficient Haptic Texture Modeling/Rendering                                                                                                                                               
 Mudassir Ibrahim Awan, Sungjoo Kang, Dongbeom Ko, Waseem Hassan, **Seong Tae Kim**, Seokhee Jeon                                      
 _IEEE Transactions on Industrial Informatics_, 2026
 
-- **[J30]** Unsupervised Domain Adaptation for Medical Image Segmentation Using Adaptogen-Perturbation                                                                                                                                              
+- **[J31]** Unsupervised Domain Adaptation for Medical Image Segmentation Using Adaptogen-Perturbation                                                                                                                                              
 Hong Joo Lee, Yuan Bi, Sangmin Lee, Gyeong-Moon Park, Jung Uk Kim\*, **Seong Tae Kim***, Zhongliang Jiang, Nassir Navab                                      
 _Medical Image Analysis_, 2026
 
-- **[J29]** Adversarial Wear and Tear: Exploiting Natural Damage for Generating PHysical-world Adversarial Examples                                                                                                                
+- **[J30]** Adversarial Wear and Tear: Exploiting Natural Damage for Generating PHysical-world Adversarial Examples                                                                                                                
 **Samra Irshad**, Seungkyu Lee, Nassir Navab, Hong Joo Lee\*, **Seong Tae Kim***                                     
 _IEEE Transactions on Dependable and Secure Computing_, 2026
 
@@ -70,7 +78,7 @@ _IEEE Transactions on Dependable and Secure Computing_, 2026
 **Samra Irshad**, Junho Kim, **Seong Tae Kim***                        
 _Medical Imaging with Deep Learning conference (MIDL)_, 2026 (Taipei)
 
-- **[C59]** SurgCheck: Do Vision–Language Models Really Look at Images in Surgical VQA?                                                                                                                                                                  
+- **[J29]** SurgCheck: Do Vision–Language Models Really Look at Images in Surgical VQA?                                                                                                                                                                  
 Jongmin Shin†, **Ka Young Kim†**, **Eunki Cho**, **Seong Tae Kim**\*, Namkee Oh\*                         
 _International Conference on Information Processing in Computer-Assisted Interventions (IPCAI)_, 2026 (Nagoya)                          
 _International Journal of Computer Assisted Radiology and Surgery_
@@ -83,15 +91,20 @@ _IEEE Access_, 2026
 Tobias Rueckert, David Rauber, ..., **Eunki Cho, Hyeon Bae Kim, Oh Sung Choo, Ka Young Kim, Seong Tae Kim**, ...,  Stefanie Speidel, Daniel Rueckert, Hubertus Feussner, Dirk Wilhelm, Christoph Palm                                      
 _Medical Image Analysis_, 2026
 
-- **[C58]** Leveraging Textual Compositional Reasoning for Robust Change Captioning                                                                                                                                         
+- **[C59]** Leveraging Textual Compositional Reasoning for Robust Change Captioning                                                                                                                                         
 Kyu Ri Park, Jiyoung Park, **Seong Tae Kim**, Hong Joo Lee, and Jung Uk Kim\*                        
 _AAAI Conference on Artificial Intelligence (**AAAI**)_, 2026 (Singapore)
 
 ### 2025
 
-- **[C57]** Disentangled Concepts Speak Louder Than Words: Explainable Video Action Recognition                                                                                                                                         
+- **[C58]** Disentangled Concepts Speak Louder Than Words: Explainable Video Action Recognition                                                                                                                                         
 Jongseo Lee, Wooil Lee, Gyeong-Moon Park\* , **Seong Tae Kim**\*  and Jinwoo Choi\*              
-_Conference on Neural Information Processing Systems (**NeurIPS**)_, 2025 (San Diego)
+_Conference on Neural Information Processing Systems (**NeurIPS**)_, 2025 (San Diego)                            
+
+- **[C57]** Teddysum at the ntcir-18 hidden-rad task: Using rag and tree-of-thought for causal explanation generation                                                                                                                                                       
+**Youngseob Won**, Younggyun Hahm , Chanhyuk Yoon, **Seong Tae Kim***                                                                                                                                        
+_NTCIR Conference on Evaluation of Information Access Technologies_, 2025 (Tokyo)
+
 - **[J26]** Understanding Adversarial Robustness of Deep Neural Networks via Decision Reliance                                                                                                              
 **Soyoun Won†**, **Hyeon Bae Kim†**, **Yong Hyun Ahn†**, Hong Joo Lee\*, **Seong Tae Kim***           
 _Image and Vision Computing_, 2025
