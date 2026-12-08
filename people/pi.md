@@ -39,7 +39,7 @@ st.kim@khu.ac.kr
   - Advisor: [Prof. Konstantinos N Plataniotis](https://scholar.google.com/citations?user=W-4N_2gAAAAJ)
   
 #### Professional Services
-* Organizing Committee - _MICCAI 2025 (Outreach Chair)_, _GRAIL of MICCAI (2025,2026)_, _IJCAI 2024 (Workshop and Tutorial Coordinator)_, IEEE BHI 2026 Special Session on Generalist and Agentic Multimodal Foundation Models
+* Organizing Committee - _MICCAI 2025 (Outreach Chair)_, _GRAIL of MICCAI (2025,2026)_, _IJCAI 2024 (Workshop and Tutorial Coordinator)_
 * Associate Editor - IEEE Trans. Circuits and Systems for Video Technology (2022.1~2025.12) 
 * Board member of MICCAI SIGHCI (2025~)
 * Area Chair / Senior Program Committee - _MICCAI (2022,2023,2024,2026)_, AAAI AI Alignment Track (2026,2027)
@@ -60,7 +60,7 @@ Transactions on Pattern Analysis and Machine Intelligence_, _IEEE Transactions o
 
 #### Talks
 * 2026.12 Toward Trustworthy Surgical AI: Explainable and Evidence-Grounded Video Understanding @ [University of Hong Kong]()
-* 2026.12 Generalist Multimodal Foundation Models for Human-AI Teaming @ [IEEE BHI Special Session](https://bhi.embs.org/2026/program/generalist-and-agentic-multimodal-foundation-models-for-biomedical-data-fusion/)
+* 2026.12 Generalist Multimodal Foundation Models for Human-AI Teaming @ [IEEE BHI Special Session on Generalist and Agentic Multimodal Foundation Models](https://bhi.embs.org/2026/program/generalist-and-agentic-multimodal-foundation-models-for-biomedical-data-fusion/)
 * 2026.12 Explainable Multimodal AI for Surgical Video Understanding @ [International Symposium of SAIHST](https://saihst.org/program)
 * 2026.10 Toward Trustworthy Agentic Surgical AI @ [KOSAIM2026]()
 * 2026.06 Building Trustworthy Human-AI Collaboration in Visual Understanding @ [Summer Annual Conference of IEIE 2026]()
