@@ -59,7 +59,7 @@ Transactions on Pattern Analysis and Machine Intelligence_, _IEEE Transactions o
 * Honorable Mention Poster Award, SPIE Medical Imaging (2015)
 
 #### Talks
-* 2026.12 Toward Trustworthy Surgical AI: Explainable and Evidence-Grounded Video Understanding @ [University of Hong Kong]
+* 2026.12 Toward Trustworthy Surgical AI: Explainable and Evidence-Grounded Video Understanding @ [University of Hong Kong]()
 * 2026.12 Generalist Multimodal Foundation Models for Human-AI Teaming @ [IEEE BHI Special Session](https://bhi.embs.org/2026/program/generalist-and-agentic-multimodal-foundation-models-for-biomedical-data-fusion/)
 * 2026.12 Explainable Multimodal AI for Surgical Video Understanding @ [International Symposium of SAIHST](https://saihst.org/program)
 * 2026.10 Toward Trustworthy Agentic Surgical AI @ [KOSAIM2026]()
