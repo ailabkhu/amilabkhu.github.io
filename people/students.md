@@ -12,7 +12,7 @@ subtitle: AMI Lab Family
 * [Minkuk Kim](https://geppa.github.io/)
 * [Hyeon Bae Kim](students/HyeonbaeKim.md) (Student Representative)            
 * [Youngtae Kim](students/YoungtaeKim.md)
-* [Suyong Yun](students/SuyongYun.md)
+* [Suyong Yun](https://suyong-3.github.io/)
 * [Zulkaif Sajjad](students/ZulkaifSajjad.md)
 
 #### MS students
