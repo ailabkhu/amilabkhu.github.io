@@ -38,7 +38,7 @@ _European Conference on Computer Vision (**ECCV**)_, 2026 (Malmö)
 _NTCIR Conference on Evaluation of Information Access Technologies_, 2026 (Tokyo)
 
 - **[J35]** NAR-SeqDec: Negation-Aware Sequential Concept Decomposition for Interpreting Medical Vision-Language Representations in Chest Radiography                                                                                                                    
-**Youngseob Won**, **Hyeon Bae Kim**, **Jeongin Base**, **Seong Tae Kim***                                                                                                                                                                                                  
+**Youngseob Won**, **Hyeon Bae Kim**, **Jeongin Bae**, **Seong Tae Kim***                                                                                                                                                                                                  
 _IEEE Access_, 2026
 
 - **[J34]** SegSTRONG-C: Segmenting Surgical Tools Robustly On Non-adversarial Generated Corruptions                                                                                                                     
