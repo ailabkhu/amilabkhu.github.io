@@ -5,7 +5,7 @@ subtitle: AMI Lab Family
 ---
   
 #### PhD/MS-PhD students
-* [Eunki Cho](students/EnkiCho.md) 
+* [Eunki Cho](https://cekkec.github.io/) 
 * [Yong Hyun Ahn](students/YongHyunAhn.md)                        
 * [Ameer Hamza](students/AmeerHamza.md)
 * [Samra Irshad](students/Sam.md)
