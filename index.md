@@ -154,6 +154,7 @@ Please feel free to contacy by email (st.kim@khu.ac.kr) with a brief introductio
 
 ### Recent News
 <hr>
+- Dec. 2027 One paper got accepted to **ICLR 2027**! Congrats Huy! 
 - Sep. 2026 Two papers got accepted to **NeurIPS 2026**! Congrats Minkuk, Eunki, Hyeon Bae!
 - Sep. 2026 Minkuk is at University of Illinois Urbana-Champaign for six months as a visiting scholar.
 - Aug. 2026 Ka Young completed her MS program and she will start a PhD journey at TU Munich! Congrats! 
