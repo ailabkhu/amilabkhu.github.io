@@ -18,7 +18,6 @@ div.row ul li {
 **Bold**: Member of Augmented Intelligence Lab.              
 
 - **[S49]** Anchor-Guided Personalization for Federated Prompt Learning in Vision-Language Models                                                                                                                          
-
 **Huy Quang Le**, Loc X. Nguyen, Trung Thanh Pham, Eui-Nam Huh\*, **Seong Tae Kim***, Choong Seon Hong\*                        
 _International Conference on Learning Representations (**ICLR**)_, 2027 (San Francisco)
 
