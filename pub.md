@@ -16,6 +16,11 @@ div.row ul li {
 *: Corresponding Author, †: Joint first author                                                                                                                 
 **Bold**: Member of Augmented Intelligence Lab.              
 
+### 2027  
+- **[C69]** Anchor-Guided Personalization for Federated Prompt Learning in Vision-Language Models                                                                                                                          
+**Huy Quang Le**, Loc X. Nguyen, Trung Thanh Pham, Eui-Nam Huh\*, **Seong Tae Kim***, Choong Seon Hong\*                        
+_International Conference on Learning Representations (**ICLR**)_, 2027 (San Francisco)
+
 ### 2026  
 - **[C68]** TimeTraveler: Temporal Strategy Planning with Time Dictionary for Streaming Video Understanding                                                                                                                          
  **Minkuk Kim**, Junho Kim\*, **Seong Tae Kim***                                                                                                                                               
