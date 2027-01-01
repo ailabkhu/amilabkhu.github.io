@@ -16,7 +16,7 @@ subtitle: Life in AMI Lab
 <img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/NeurIPS26_4.jpg" width="700" align="center"/>
 
 #### Techtalk @ HKU, December 2026    
-<img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/HKU2026.jpg" width="700" align="center"/>
+<img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/TechTalk_HKU2026.jpg" width="700" align="center"/>
 
 
 #### Gathering, September 2026    
