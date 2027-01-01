@@ -9,6 +9,16 @@ subtitle: Life in AMI Lab
 
 ## 2026
 
+#### NeurIPS2026, December 2026    
+<img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/NeurIPS26_1.jpg" width="700" align="center"/>
+<img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/NeurIPS26_2.jpg" width="700" align="center"/>
+<img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/NeurIPS26_3.jpg" width="700" align="center"/>
+<img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/NeurIPS26_4.jpg" width="700" align="center"/>
+
+#### Techtalk @ HKU, December 2026    
+<img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/HKU2026.jpg" width="700" align="center"/>
+
+
 #### Gathering, September 2026    
 <img src="https://raw.githubusercontent.com/ailabkhu/ailabkhu.github.io/master/img/photo/2609_AMI.jpg" width="700" align="center"/>
 
